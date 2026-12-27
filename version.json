@@ -1,7 +1,7 @@
 {
- "version": 12,
+ "version": 13,
  "archivos": {
-  "dk64_mapa.apworld": "89069aa40a0ba0e7c648b27c9516dfd4a022c30b464678c19d99c5ece9708c90",
+  "dk64_mapa.apworld": "48bcbc36a45fb895b4335509bdc443f09b708d2752743eaa14cc2378a01a861e",
   "index.html": "6ff7164228e6d434ca61372ecd0e98d0f25888cae3101f0e16d92f35f50671da",
   "datos.json": "ec8b593cd5f25d796bcd725f1f25bfda000c70ab48970c27337215dbc728a860"
  }
