@@ -1,8 +1,8 @@
 {
- "version": 9,
+ "version": 10,
  "archivos": {
-  "dk64_mapa.apworld": "4ba3967858b9abbc9d9909d48145c163b42c925999702e854542aca30864f31a",
-  "index.html": "0bdcdc8b97746f28f234ebf5d33f256d778bc8598aa578a4e8214a89d909b407",
+  "dk64_mapa.apworld": "194b0f452ac7b9c06dd0458d077cbffdf0784c4f4afa1ce29ce6fc32f37854b7",
+  "index.html": "80da777076bc55743d44488510b77af15aea9f532405c082ad57b729befd7d7b",
   "datos.json": "36e7347f3c37b04d222a4d11f1c9dc57c68fa741a506bb5bc9fab8e235f0740c"
  }
 }
